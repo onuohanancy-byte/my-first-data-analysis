@@ -12,3 +12,14 @@ This project analyses a dataset to find insight.
 
 What I learnt:
 Charts
+
+# Student Exam Scores Analysis
+
+## Dataset
+Columns: Student Name, Exam Score
+
+## Tools Used
+- Excel / Google Sheets
+
+## Analysis & Charts
+- Histogram: Exam score distribution
